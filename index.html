@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cryptocurrency Price Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>💰 Cryptocurrency Price Tracker</h1>
+
+    <div class="controls">
+      <select id="coinSelector" multiple>
+        <option value="bitcoin">Bitcoin</option>
+        <option value="ethereum">Ethereum</option>
+        <option value="dogecoin">Dogecoin</option>
+        <option value="litecoin">Litecoin</option>
+        <option value="cardano">Cardano</option>
+        <option value="ripple">Ripple</option>
+      </select>
+      <button id="saveCoins">Save Selection</button>
+      <button id="refreshBtn">🔄 Refresh Prices</button>
+    </div>
+
+    <div id="error" class="error"></div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Coin</th>
+          <th>Price (USD)</th>
+          <th>Change (24h)</th>
+          <th>Last Updated</th>
+        </tr>
+      </thead>
+      <tbody id="cryptoTable"></tbody>
+    </table>
+
+    <div id="loader" class="loader">Loading more coins...</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

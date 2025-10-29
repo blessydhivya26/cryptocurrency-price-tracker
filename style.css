@@ -1,0 +1,72 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+  margin: 0;
+  padding: 20px;
+}
+
+.app {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+h1 {
+  color: #38bdf8;
+  margin-bottom: 20px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+select {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #38bdf8;
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0284c7;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #334155;
+}
+
+th {
+  background: #1e293b;
+}
+
+.error {
+  color: #f87171;
+  margin-bottom: 10px;
+}
+
+.loader {
+  display: none;
+  margin-top: 20px;
+  color: #94a3b8;
+}
